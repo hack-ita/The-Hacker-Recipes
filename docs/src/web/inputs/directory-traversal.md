@@ -114,3 +114,5 @@ Various filters could be set for a web application (using a Web Application Fire
 [https://portswigger.net/web-security/file-path-traversal](https://portswigger.net/web-security/file-path-traversal)
 
 [https://www.soffensive.com/posts/web-app-sec/2018-06-19-exploiting-blind-file-reads-path-traversal-vulnerabilities-on-microsoft-windows-operating-systems/](https://www.soffensive.com/posts/web-app-sec/2018-06-19-exploiting-blind-file-reads-path-traversal-vulnerabilities-on-microsoft-windows-operating-systems/)
+
+[https://en.hackita.it/articoli/path-traversal/](https://en.hackita.it/articoli/path-traversal/)
